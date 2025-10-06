@@ -1,0 +1,14 @@
+streamlit
+opencv-python
+deepface
+SpeechRecognition
+librosa
+transformers
+torch
+matplotlib
+plotly
+numpy
+scipy
+pydub
+tensorflow==2.15.0
+wrapt==1.14.1
